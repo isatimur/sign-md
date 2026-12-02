@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "wayfinding",
+  "business": "Eastbrook Public Library",
+  "title": "Ground floor",
+  "theme": "municipal",
+  "size": "a2",
+  "orientation": "landscape",
+  "distance": 4,
+  "directions": [
+    { "arrow": "left", "label": "Toilets", "icon": "toilets", "note": "Baby change inside" },
+    { "arrow": "up", "label": "Lift", "icon": "lift", "note": "All floors" },
+    { "arrow": "right", "label": "Reading room", "icon": "stairs", "note": "First floor, by the stairs" },
+    { "arrow": "down-left", "label": "Way out", "icon": "exit" }
+  ]
+}

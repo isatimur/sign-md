@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "wifi",
+  "business": "The Larkspur Hotel",
+  "title": "Free Wi-Fi",
+  "subtitle": "For guests in the lobby and the garden bar",
+  "theme": "boutique",
+  "size": "a4",
+  "distance": 1,
+  "wifi": { "network": "Larkspur-Guest", "password": "violet-teapot-42", "security": "WPA" },
+  "footer": "Ask at the front desk if you need help."
+}

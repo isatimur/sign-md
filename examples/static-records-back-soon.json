@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "closed",
+  "business": "Static Records",
+  "title": "Back in a bit",
+  "theme": "punk",
+  "size": "a4",
+  "mirror": false,
+  "distance": 2,
+  "lang": "en-GB",
+  "back": { "time": "14:30" },
+  "body": "Gone to pick up a crate of vinyl.\nPost trade-ins through the slot.",
+  "footer": "Urgent? Call 07700 900123"
+}

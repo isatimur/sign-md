@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Sign",
+      "description": "Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall.",
+      "skills": ["sign-md"]
+    }
+  ]
+}

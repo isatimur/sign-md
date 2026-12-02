@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "sign-md",
+  "displayName": "Sign",
+  "version": "0.1.0",
+  "description": "Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall. Opening hours, wayfinding, room signs, price boards, Wi-Fi cards. Letter heights from viewing distance, tested contrast, five themes.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/sign-md/",
+  "repository": "https://github.com/isatimur/sign-md",
+  "license": "MIT",
+  "keywords": [
+    "sign",
+    "signage",
+    "wayfinding",
+    "opening-hours",
+    "accessibility",
+    "print",
+    "agent-skill",
+    "claude-code"
+  ]
+}

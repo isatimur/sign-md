@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "notice",
+  "business": "Fernhill Community Hall",
+  "title": "No smoking",
+  "icon": "no-smoking",
+  "theme": "municipal",
+  "size": "a4",
+  "distance": 2,
+  "body": "This includes vapes and e‑cigarettes.\nPlease smoke outside, past the car park gate.",
+  "footer": "Thank you for keeping the hall safe for everyone."
+}

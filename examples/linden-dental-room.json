@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "room",
+  "business": "Linden Street Dental",
+  "code": "2.14",
+  "title": "Hygiene room",
+  "theme": "clinic",
+  "size": "a4",
+  "orientation": "landscape",
+  "distance": 2,
+  "items": [
+    { "name": "Maya Okonkwo-Hart", "note": "Dental hygienist, Monday to Thursday" },
+    { "name": "Tomas Ferreira", "note": "Dental hygienist, Friday" }
+  ],
+  "footer": "Please wait to be called in."
+}

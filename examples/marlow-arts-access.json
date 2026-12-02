@@ -1,0 +1,16 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "access",
+  "business": "Marlow Arts Centre",
+  "title": "Access for everyone",
+  "theme": "clinic",
+  "size": "a3",
+  "distance": 1.5,
+  "items": [
+    { "icon": "accessible", "name": "Step-free entrance", "note": "Ramp on Bridge Lane, ten metres to the left" },
+    { "icon": "lift", "name": "Lift to every floor" },
+    { "icon": "toilets", "name": "Accessible toilet", "note": "Ground floor, past the box office" },
+    { "icon": "info", "name": "Ask us for large-print programmes" }
+  ],
+  "qr": { "data": "https://marlow-arts.example.org/access", "label": "Full access guide" }
+}

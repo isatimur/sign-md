@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "sign-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall. Install via /plugin marketplace add isatimur/sign-md or npx skills add isatimur/sign-md.",
+  "plugins": [
+    {
+      "name": "sign-md",
+      "source": "./",
+      "description": "sign-md skill: what the sign should say, then JSON, validate, three theme previews, one print-ready HTML sign.",
+      "homepage": "https://isatimur.github.io/sign-md/",
+      "license": "MIT",
+      "keywords": [
+        "sign",
+        "signage",
+        "print",
+        "agent-skill"
+      ]
+    }
+  ]
+}

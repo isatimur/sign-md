@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "prices",
+  "business": "Halden Barbers",
+  "title": "Price list",
+  "theme": "punk",
+  "size": "a3",
+  "distance": 2.5,
+  "lang": "en-GB",
+  "currency": "GBP",
+  "items": [
+    { "name": "Haircut", "price": 18 },
+    { "name": "Skin fade", "price": 22 },
+    { "name": "Beard trim", "price": 10 },
+    { "name": "Hot towel shave", "price": 20 },
+    { "name": "Kids' cut", "price": 12, "note": "Under 12" }
+  ],
+  "badges": [
+    { "icon": "card", "text": "Cards and cash" },
+    { "icon": "wifi", "text": "Free Wi-Fi" }
+  ],
+  "footer": "Walk-ins welcome. Book at halden.example.com"
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sign social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@600;800;900&family=Red+Hat+Mono:wght@500&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #e8e9e5; color: #111214; font-family: "Public Sans", Arial, sans-serif; position: relative; }
+  .bar { position: absolute; left: 0; right: 0; top: 0; height: 84px; background: #111214; display: flex; align-items: center; padding: 0 64px; gap: 16px; color: #fff; font-weight: 900; font-size: 34px; letter-spacing: -.01em; }
+  .mark { display: inline-grid; place-items: center; width: 50px; height: 50px; border-radius: 50%; background: #ffd23f; color: #111214; font-size: 32px; }
+  .copy { position: absolute; left: 64px; top: 128px; width: 560px; display: flex; flex-direction: column; gap: 22px; }
+  h1 { font-weight: 900; font-size: 70px; line-height: .98; letter-spacing: -.035em; }
+  p { font-size: 27px; line-height: 1.35; color: #3b3e43; font-weight: 600; }
+  .tags { display: flex; gap: 12px; margin-top: 6px; font: 500 19px/1 "Red Hat Mono", monospace; }
+  .tags span { background: #111214; color: #ffd23f; padding: 9px 12px; border-radius: 6px; }
+  .plate { position: absolute; box-shadow: 0 2px 4px rgba(0,0,0,.14), 0 26px 50px -12px rgba(17,18,20,.45); }
+  .way { right: 52px; top: 118px; width: 560px; }
+  .hours { right: 380px; top: 336px; width: 180px; transform: rotate(-2deg); }
+  .back { right: 70px; top: 330px; width: 186px; transform: rotate(2deg); }
+</style>
+</head>
+<body>
+  <div class="bar"><span class="mark">→</span>sign-md</div>
+  <div class="copy">
+    <h1>Signs people can read from across the room.</h1>
+    <p>Tell your agent what the sign should say. Letter heights from viewing distance, tested contrast.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="plate way" src="../../site/shots/eastbrook-library-wayfinding.jpg" alt="">
+  <img class="plate hours" src="../../site/shots/padaria-flor-de-sal.jpg" alt="">
+  <img class="plate back" src="../../site/shots/static-records-back-soon.jpg" alt="">
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "hours",
+  "business": "Padaria Flor de Sal",
+  "title": "Horário",
+  "lang": "pt-PT",
+  "theme": "chalk",
+  "size": "a4",
+  "distance": 1.5,
+  "hours": {
+    "mon": ["07:30-13:00", "15:00-19:30"],
+    "tue": ["07:30-13:00", "15:00-19:30"],
+    "wed": ["07:30-13:00", "15:00-19:30"],
+    "thu": ["07:30-13:00", "15:00-19:30"],
+    "fri": ["07:30-13:00", "15:00-19:30"],
+    "sat": ["08:00-13:00"],
+    "sun": "closed",
+    "holidays": [
+      { "date": "2026-12-24", "name": "Véspera de Natal", "hours": ["07:30-14:00"] },
+      { "date": "2026-12-25", "to": "2026-12-26", "name": "Natal", "hours": "closed" }
+    ]
+  },
+  "badges": [{ "icon": "card", "text": "Aceitamos cartão" }]
+}

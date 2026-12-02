@@ -1,0 +1,18 @@
+{
+  "$schema": "../schema/sign-md.schema.json",
+  "kind": "aframe",
+  "business": "Lumen Coffee",
+  "title": "Today's specials",
+  "theme": "chalk",
+  "size": "a2",
+  "distance": 3,
+  "lang": "en-IE",
+  "currency": "EUR",
+  "items": [
+    { "name": "Pumpkin soup", "price": 6.5, "note": "with sourdough" },
+    { "name": "Flat white", "price": 3.4 },
+    { "name": "Cardamom bun", "price": 3.2 },
+    { "name": "Hot chocolate", "price": 3.8 }
+  ],
+  "qr": { "data": "https://lumen.example.com/menu", "label": "Full menu" }
+}

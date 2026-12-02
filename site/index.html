@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign · Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall.</title>
+<meta name="description" content="Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall. Letter heights from viewing distance, tested contrast, five themes. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/sign-md/">
+<meta name="theme-color" content="#111214">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sign: readable signs from your agent">
+<meta property="og:description" content="Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall.">
+<meta property="og:url" content="https://isatimur.github.io/sign-md/">
+<meta property="og:image" content="https://isatimur.github.io/sign-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="sign-md: a wayfinding panel, a chalkboard opening-hours sign and a back-soon flyer, all made by the engine">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,600;0,800;0,900;1,400&amp;family=Red+Hat+Mono:wght@500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="sign-md home"><span class="mark" aria-hidden="true">→</span>sign-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/sign-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="tag">Agent skill</span> Open source, MIT</p>
+        <h1 id="hero-title">Signs people can read from across the room.</h1>
+        <p class="lede">Tell your agent what the sign should say, get a clear, readable sign for the door, the window or the wall.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#examples">See the examples</a>
+        </div>
+      </div>
+      <div class="wall">
+        <a class="plate plate-way" href="examples/eastbrook-library-wayfinding-municipal.html"><img src="shots/eastbrook-library-wayfinding.jpg" width="1280" height="906" alt="A green wayfinding panel for a library ground floor: yellow arrows to the toilets, the lift, the reading room and the way out, each with a white pictogram tile"></a>
+        <a class="plate plate-hours" href="examples/padaria-flor-de-sal-chalk.html"><img src="shots/padaria-flor-de-sal.jpg" width="1280" height="1810" alt="A chalkboard in a wooden frame with a Portuguese bakery's opening hours, a split shift on weekdays and two Christmas dates"></a>
+        <a class="plate plate-back" href="examples/static-records-back-soon-punk.html"><img src="shots/static-records-back-soon.jpg" width="1280" height="1810" alt="An acid-yellow record shop flyer: Back in a bit, back at 14:30, in a heavy mono headline with a pink offset"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 class="blade" id="how-title"><span class="blade-arrow" aria-hidden="true">→</span>How it works</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-no" aria-hidden="true">1</span>
+          <h3>Say what the sign is for</h3>
+          <p>“We close for lunch from one to three, and we are shut on Sundays and Christmas Day.” The agent asks only for what is missing, such as how far away people stand.</p>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">2</span>
+          <h3>Pick a look</h3>
+          <p>The agent writes a small JSON file, checks it, and shows your sign in three themes side by side. You choose one.</p>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">3</span>
+          <h3>Print and put it up</h3>
+          <p>You get one HTML page sized for A4, A3, A2, Letter or Tabloid. Print it, save it as PDF, or print it mirrored on clear film for the inside of a window.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="rules" class="section section-dark" aria-labelledby="rules-title">
+    <div class="wrap">
+      <h2 class="blade blade-light" id="rules-title"><span class="blade-arrow" aria-hidden="true">→</span>Readable by rule, not by taste</h2>
+      <p class="section-lede">You say how far away people stand. The engine works out the smallest capital letter they can still read, and never prints smaller. If the words do not fit, it tells you to use a bigger sheet.</p>
+      <div class="ruler" role="img" aria-label="Capital letter height grows with distance: 5.8 mm at 1 metre, 17.5 mm at 3 metres, 29.1 mm at 5 metres, 58.2 mm at 10 metres">
+        <div class="stop"><span class="glyph" style="--cap:9px">H</span><b>1 m</b><span>5.8 mm</span></div>
+        <div class="stop"><span class="glyph" style="--cap:28px">H</span><b>3 m</b><span>17.5 mm</span></div>
+        <div class="stop"><span class="glyph" style="--cap:47px">H</span><b>5 m</b><span>29.1 mm</span></div>
+        <div class="stop"><span class="glyph" style="--cap:93px">H</span><b>10 m</b><span>58.2 mm</span></div>
+      </div>
+      <ul class="rules">
+        <li><b>Letter height from distance.</b> 5.8 mm of capital height for every metre: a Snellen letter, doubled for 20/40 vision, doubled again so people read at a glance. A stricter US ADA 703.5.5 rule is one flag away.</li>
+        <li><b>Contrast you can measure.</b> Every text colour in every theme passes WCAG 4.5:1, and 7:1 on wayfinding signs. The print check measures it in a real browser.</li>
+        <li><b>No shouting.</b> Titles may be in capitals. Sentences may not: the engine refuses running text in capitals, because it reads slower.</li>
+        <li><b>Words with every pictogram.</b> Toilets, lift, stairs, exit, Wi-Fi, card payment: each symbol comes with its word, so nobody has to guess.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="themes" class="section" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 class="blade" id="themes-title"><span class="blade-arrow" aria-hidden="true">→</span>Five themes, one bakery</h2>
+      <p class="section-lede">The same opening hours in every theme. Each has its own typefaces and layout. Every image is real output from the engine.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/padaria-flor-de-sal-municipal.html"><img src="shots/theme-municipal.jpg" width="1280" height="1810" loading="lazy" alt="Municipal theme: white highway lettering on deep green, a white business-name tile and a rounded white keyline"></a>
+          <figcaption><b>municipal</b> Enamel street-sign panel, highway lettering.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/padaria-flor-de-sal-chalk.html"><img src="shots/theme-chalk.jpg" width="1280" height="1810" loading="lazy" alt="Chalk theme: hand lettering on a blackboard in a wooden frame, times in chalk yellow, closed days in pink"></a>
+          <figcaption><b>chalk</b> Café blackboard in a wooden frame.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/padaria-flor-de-sal-boutique.html"><img src="shots/theme-boutique.jpg" width="1280" height="1810" loading="lazy" alt="Boutique theme: a display serif in ivory on near-black, inside a double gold keyline, centred"></a>
+          <figcaption><b>boutique</b> Gilded shopfront serif, ivory on black.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/padaria-flor-de-sal-clinic.html"><img src="shots/theme-clinic.jpg" width="1280" height="1810" loading="lazy" alt="Clinic theme: a deep teal header band with a rounded corner over soft mint rows, in a very legible sans"></a>
+          <figcaption><b>clinic</b> Calm teal band, hyperlegible type.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/padaria-flor-de-sal-punk.html"><img src="shots/theme-punk.jpg" width="1280" height="1810" loading="lazy" alt="Punk theme: black mono type on acid yellow with gaffer-tape strips and black closed stickers"></a>
+          <figcaption><b>punk</b> Record-shop flyer, black on acid yellow.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="section section-wall" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 class="blade" id="examples-title"><span class="blade-arrow" aria-hidden="true">→</span>Ten signs for invented places</h2>
+      <p class="section-lede">Every kind of sign the skill makes. Open one to see the print page; each also exists in all five themes.</p>
+      <ul class="examples">
+        <li><a href="examples/padaria-flor-de-sal-chalk.html"><img src="shots/padaria-flor-de-sal.jpg" width="1280" height="1810" loading="lazy" alt="Opening hours for Padaria Flor de Sal in Portuguese on a chalkboard"><span class="ex-kind">Opening hours</span><span class="ex-meta">Portuguese · A4 · 1.5 m</span></a></li>
+        <li><a href="examples/oud-al-nada-hours-boutique.html"><img src="shots/oud-al-nada-hours.jpg" width="1280" height="1810" loading="lazy" alt="Opening hours for a perfume shop in Arabic, right to left, ivory on black with a gold keyline"><span class="ex-kind">Opening hours</span><span class="ex-meta">Arabic, right to left · A4</span></a></li>
+        <li><a href="examples/eastbrook-library-wayfinding-municipal.html"><img src="shots/eastbrook-library-wayfinding.jpg" width="1280" height="906" loading="lazy" alt="A library wayfinding panel with four arrows and pictograms"><span class="ex-kind">Wayfinding</span><span class="ex-meta">A2 landscape · 4 m · 7:1 contrast</span></a></li>
+        <li><a href="examples/linden-dental-room-clinic.html"><img src="shots/linden-dental-room.jpg" width="1280" height="906" loading="lazy" alt="A dental practice room sign: room 2.14, Hygiene room, with two hygienists' names"><span class="ex-kind">Room sign</span><span class="ex-meta">A4 landscape · 2 m</span></a></li>
+        <li><a href="examples/static-records-back-soon-punk.html"><img src="shots/static-records-back-soon.jpg" width="1280" height="1810" loading="lazy" alt="A back-soon sign for a record shop, back at 14:30"><span class="ex-kind">Back soon</span><span class="ex-meta">A4 · 2 m · back at 14:30</span></a></li>
+        <li><a href="examples/fernhill-hall-notice-municipal.html"><img src="shots/fernhill-hall-notice.jpg" width="1280" height="1810" loading="lazy" alt="A no-smoking notice for a community hall with the no-smoking pictogram"><span class="ex-kind">Notice</span><span class="ex-meta">A4 · 2 m</span></a></li>
+        <li><a href="examples/halden-barbers-prices-punk.html"><img src="shots/halden-barbers-prices.jpg" width="1280" height="1810" loading="lazy" alt="A barber's price list with prices in black stickers on acid yellow"><span class="ex-kind">Price board</span><span class="ex-meta">A3 · pounds sterling</span></a></li>
+        <li><a href="examples/larkspur-wifi-boutique.html"><img src="shots/larkspur-wifi.jpg" width="1280" height="1810" loading="lazy" alt="A hotel Wi-Fi card with the network name, the password and a QR code that joins the network"><span class="ex-kind">Wi-Fi card</span><span class="ex-meta">A4 · QR joins the network</span></a></li>
+        <li><a href="examples/lumen-coffee-aframe-chalk.html"><img src="shots/lumen-coffee-aframe.jpg" width="1284" height="1812" loading="lazy" alt="A café A-frame chalkboard with today's specials, prices in euros and a menu QR code"><span class="ex-kind">A-frame board</span><span class="ex-meta">A2 · 3 m · euros</span></a></li>
+        <li><a href="examples/marlow-arts-access-clinic.html"><img src="shots/marlow-arts-access.jpg" width="1280" height="1810" loading="lazy" alt="Access information for an arts centre: step-free entrance, lift, accessible toilet, large print"><span class="ex-kind">Access info</span><span class="ex-meta">A3 · 1.5 m</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="section" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 class="blade" id="install-title"><span class="blade-arrow" aria-hidden="true">→</span>Install</h2>
+      <div class="install">
+        <div class="box">
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/sign-md
+/plugin install sign-md@sign-md</code></pre>
+        </div>
+        <div class="box">
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/sign-md</code></pre>
+        </div>
+        <div class="box">
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/sign-md render sign.json --size a3 --distance 3</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export uses Playwright when you have it.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true">→</span>sign-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/sign-md">Source on GitHub</a>. All businesses in the examples are invented.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

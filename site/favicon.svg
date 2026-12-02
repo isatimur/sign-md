@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>sign-md</title>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#123d30"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="8" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M14 27.5h20V17l18 15-18 15V36.5H14z" fill="#ffd23f"/>
+</svg>
